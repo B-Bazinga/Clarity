@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Hanken Grotesk"; src: url("/fonts/ui-hanken.woff2") format("woff2"); font-weight: 100 900; font-display: swap }
+@font-face { font-family: "Familjen Grotesk"; src: url("/fonts/ui-familjen.woff2") format("woff2"); font-weight: 400 700; font-display: swap }
+/* Board fonts, made by scripts/fonts.py */
+@font-face { font-family: "cl-anton"; src: url("/fonts/anton-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-caveat"; src: url("/fonts/caveat-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-caveat"; src: url("/fonts/caveat-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-caveat"; src: url("/fonts/caveat-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-familjen"; src: url("/fonts/familjen-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-familjen"; src: url("/fonts/familjen-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-familjen"; src: url("/fonts/familjen-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-familjen"; src: url("/fonts/familjen-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-familjen"; src: url("/fonts/familjen-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-fraunces"; src: url("/fonts/fraunces-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-fraunces"; src: url("/fonts/fraunces-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-fraunces"; src: url("/fonts/fraunces-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-fraunces"; src: url("/fonts/fraunces-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-fraunces"; src: url("/fonts/fraunces-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-garamond"; src: url("/fonts/garamond-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-garamond"; src: url("/fonts/garamond-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-garamond"; src: url("/fonts/garamond-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-garamond"; src: url("/fonts/garamond-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-garamond"; src: url("/fonts/garamond-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-hanken"; src: url("/fonts/hanken-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-hanken"; src: url("/fonts/hanken-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-hanken"; src: url("/fonts/hanken-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-hanken"; src: url("/fonts/hanken-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-hanken"; src: url("/fonts/hanken-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-lora"; src: url("/fonts/lora-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-lora"; src: url("/fonts/lora-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-lora"; src: url("/fonts/lora-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-lora"; src: url("/fonts/lora-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-lora"; src: url("/fonts/lora-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-playfair"; src: url("/fonts/playfair-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-playfair"; src: url("/fonts/playfair-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-playfair"; src: url("/fonts/playfair-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-playfair"; src: url("/fonts/playfair-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-playfair"; src: url("/fonts/playfair-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-reenie"; src: url("/fonts/reenie-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-worksans"; src: url("/fonts/worksans-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-worksans"; src: url("/fonts/worksans-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-worksans"; src: url("/fonts/worksans-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap }
+@font-face { font-family: "cl-worksans"; src: url("/fonts/worksans-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap }
+@font-face { font-family: "cl-worksans"; src: url("/fonts/worksans-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap }
+
+:root, .light {
+  --c-ink: #14223B; --c-ink-soft: #54627A; --c-on-ink: #FFFFFF;
+  --c-sun: #FFC63F; --c-sun-deep: #F2B01E; --c-on-sun: #14223B;
+  --c-sky: #CBE6EE; --c-sky-soft: #E6F3F7; --c-mist: #EDF2F4;
+  --c-paper: #FFFFFF; --c-fill: #F0F4F6; --c-line: #D9E1E7; --c-line-strong: #8391A3;
+  --c-pick: #2B5BE3; --c-pick-soft: #E4ECFE; --c-coral: #E2604A;
+  --c-danger: #B3301D; --c-ok: #23704D; --c-warn: #855000; --c-warn-soft: #FFF1CF;
+  --shade: 20 34 59;
+  --f-head: "Familjen Grotesk", "Hanken Grotesk", system-ui, sans-serif;
+  --f-ui: "Hanken Grotesk", system-ui, sans-serif;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --c-ink: #EAF0F6; --c-ink-soft: #A3B2C6; --c-on-ink: #111B2C;
+  --c-sun-deep: #FFD468;
+  --c-sky: #1B3247; --c-sky-soft: #18283B; --c-mist: #0F1826;
+  --c-paper: #1A2537; --c-fill: #243147; --c-line: #2F3E55; --c-line-strong: #75859B;
+  --c-pick: #8FB1FF; --c-pick-soft: #263B66; --c-coral: #F0806C;
+  --c-danger: #FF9E8F; --c-ok: #83D3AC; --c-warn: #F4C574; --c-warn-soft: #3B301A;
+  --shade: 0 0 0;
+  color-scheme: dark;
+}
+/* The one main action can have another colour. Ink on each of these is above 7:1. */
+:root[data-accent="coral"] { --c-sun: #FF9E88; --c-sun-deep: #F98A71 }
+:root[data-accent="leaf"] { --c-sun: #A9CF8E; --c-sun-deep: #97C178 }
+:root[data-accent="sky"] { --c-sun: #8CCBE0; --c-sun-deep: #74BCD4 }
+
+@theme inline {
+  --color-ink: var(--c-ink); --color-soft: var(--c-ink-soft); --color-sun: var(--c-sun); --color-on-sun: var(--c-on-sun);
+  --color-sky: var(--c-sky); --color-mist: var(--c-mist); --color-paper: var(--c-paper); --color-fill: var(--c-fill);
+  --color-line: var(--c-line); --color-edge: var(--c-line-strong); --color-pick: var(--c-pick); --color-pick-soft: var(--c-pick-soft);
+  --color-danger: var(--c-danger); --color-ok: var(--c-ok); --color-warn: var(--c-warn);
+  --font-head: var(--f-head); --font-sans: var(--f-ui);
+}
+
+@layer base {
+  html { background: var(--c-paper); color: var(--c-ink); font-family: var(--f-ui); -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased }
+  body { min-height: 100dvh; font-size: 15px; line-height: 1.5 }
+  button { cursor: pointer; font: inherit; color: inherit }
+  button:disabled { cursor: default }
+  a { color: inherit; text-decoration: none }
+  :focus-visible { outline: 2.5px solid var(--c-pick); outline-offset: 2px }
+  ::selection { background: #ffc63f88 }
+}
+
+@layer components {
+  .h { font-family: var(--f-head); font-weight: 600; letter-spacing: -.03em; line-height: 1.04; text-wrap: balance }
+  .lab { font-size: 13px; font-weight: 600 }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 8px; font-weight: 600; font-size: 15px; white-space: nowrap; transition: background .14s, transform .14s, opacity .14s; user-select: none }
+  .btn:active { transform: translateY(1px) }
+  .btn:disabled { opacity: .45 }
+  .btn-sun { background: var(--c-sun); color: var(--c-on-sun) } .btn-sun:hover:not(:disabled) { background: var(--c-sun-deep) }
+  .btn-ink { background: var(--c-ink); color: var(--c-on-ink) } .btn-ink:hover:not(:disabled) { opacity: .88 }
+  .btn-edge { box-shadow: inset 0 0 0 1.5px var(--c-line-strong) } .btn-edge:hover:not(:disabled), .btn-quiet:hover:not(:disabled) { background: color-mix(in srgb, var(--c-ink) 7%, transparent) }
+  .btn-risk { color: var(--c-danger); box-shadow: inset 0 0 0 1.5px var(--c-danger) } .btn-risk:hover { background: color-mix(in srgb, var(--c-danger) 9%, transparent) }
+  .btn-sm { height: 32px; padding: 0 12px; font-size: 13.5px; gap: 6px }
+  .btn-lg { height: 56px; padding: 0 26px; font-size: 18px; border-radius: 10px }
+  .ib { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 8px; flex: none; transition: background .14s }
+  .ib:hover:not(:disabled) { background: var(--c-fill) } .ib[aria-pressed="true"], .ib[data-on="true"] { background: var(--c-pick-soft); color: var(--c-pick) } .ib:disabled { opacity: .35 }
+  .sheet { background: var(--c-paper); border-radius: 14px; box-shadow: 0 0 0 1px rgb(var(--shade) / .07), 0 8px 24px rgb(var(--shade) / .1); color: var(--c-ink) }
+  /* the newest board sits straight on the blue */
+  :root:not([data-theme="dark"]) .on-sky { background: transparent !important }
+  /* things drawn in dark ink keep a light tile */
+  :root[data-theme="dark"] .tile.on-light { background: #EDF2F4 }
+  :root[data-theme="dark"] .sheet { box-shadow: 0 0 0 1px rgb(255 255 255 / .07), 0 8px 24px rgb(0 0 0 / .3) }
+  :root[data-panels="clear"] .sheet { background: color-mix(in srgb, var(--c-paper) 84%, transparent); backdrop-filter: blur(18px) saturate(1.3) }
+  .ctx { display: inline-flex; align-items: center; gap: 2px; padding: 4px; border-radius: 12px; background: #14223B; color: #fff; box-shadow: 0 8px 22px rgb(20 34 59 / .28); font-size: 13.5px; font-weight: 500; white-space: nowrap }
+  .ctx .ib { width: 34px; height: 34px } .ctx .ib:hover:not(:disabled) { background: rgb(255 255 255 / .14) } .ctx .ib[aria-pressed="true"] { background: #fff; color: #14223B }
+  .ctx :focus-visible { outline-color: #8FB1FF }
+  .ctx .d { width: 1px; height: 20px; background: rgb(255 255 255 / .22); margin: 0 5px }
+  .ctx .w { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 10px; border-radius: 8px } .ctx .w:hover { background: rgb(255 255 255 / .14) }
+  .tool { width: 62px; height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-radius: 10px; font-size: 12px; font-weight: 500; line-height: 1; transition: background .14s }
+  .tool:hover { background: var(--c-fill) } .tool[aria-pressed="true"] { background: var(--c-pick-soft); color: var(--c-pick) }
+  .fld { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 11px; border-radius: 8px; background: var(--c-fill); font-size: 14px; font-variant-numeric: tabular-nums; min-width: 0 }
+  .fld:focus-within { outline: 2px solid var(--c-pick); outline-offset: 0 } .fld input { min-width: 0; width: 100%; background: none; outline: none } .fld > span { color: var(--c-ink-soft); flex: none }
+  .inp { width: 100%; height: 46px; padding: 0 14px; border-radius: 10px; box-shadow: inset 0 0 0 1.5px var(--c-line-strong); font-size: 16px; background: var(--c-paper); outline: none } .inp:focus { box-shadow: inset 0 0 0 2px var(--c-pick) }
+  .inp::placeholder, .fld input::placeholder { color: var(--c-ink-soft); opacity: 1 }
+  .seg { display: flex; padding: 3px; border-radius: 10px; background: var(--c-fill); font-size: 14px; font-weight: 500 }
+  .seg button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px; padding: 0 10px; border-radius: 7px; color: var(--c-ink-soft); white-space: nowrap }
+  .seg button[data-state="on"], .seg button[aria-pressed="true"] { background: var(--c-paper); color: var(--c-ink); box-shadow: 0 1px 3px rgb(20 34 59 / .18) }
+  :root[data-theme="dark"] .seg button[data-state="on"], :root[data-theme="dark"] .seg button[aria-pressed="true"] { background: #3a4a64 }
+  .chip { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 14px; border-radius: 17px; font-size: 14px; font-weight: 500; box-shadow: inset 0 0 0 1.5px var(--c-line); white-space: nowrap; flex: none } .chip:hover { background: var(--c-fill) }
+  .chip[aria-pressed="true"] { background: var(--c-ink); color: var(--c-on-ink); box-shadow: none }
+  .on-sky .chip:not([aria-pressed="true"]) { background: color-mix(in srgb, var(--c-paper) 60%, transparent); box-shadow: none }
+  .sw { width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(20 34 59 / .16); flex: none; position: relative } .sw[aria-pressed="true"], .sw[data-on="true"] { box-shadow: 0 0 0 2.5px var(--c-paper), 0 0 0 5px var(--c-pick) }
+  .on-sky .sw[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--c-sky), 0 0 0 5px var(--c-pick) }
+  .warn { display: flex; gap: 10px; padding: 12px 14px; border-radius: 10px; background: var(--c-warn-soft); color: var(--c-warn); font-size: 14px; line-height: 1.4 }
+  .tile.text-left { place-items: normal }
+  .tile { border-radius: 9px; background: var(--c-fill); display: grid; place-items: center; transition: background .14s; touch-action: manipulation } .tile:hover { background: color-mix(in srgb, var(--c-ink) 10%, var(--c-paper)) }
+  .picked { background: var(--c-pick-soft); box-shadow: 0 0 0 2px var(--c-pick) }
+  .sec { padding: 16px 0; border-top: 1px solid var(--c-line); display: flex; flex-direction: column; gap: 11px }
+  .menu { min-width: 210px; padding: 6px; font-size: 14.5px; z-index: 60; max-height: min(70vh, var(--radix-dropdown-menu-content-available-height, 70vh)); overflow: auto }
+  .menu [role="menuitem"], .menu [role="menuitemradio"], .menu [role="menuitemcheckbox"] { display: flex; align-items: center; gap: 10px; min-height: 36px; padding: 0 10px; border-radius: 8px; outline: none; cursor: pointer; user-select: none }
+  .menu [data-highlighted] { background: var(--c-fill) } .menu [data-disabled] { opacity: .4; cursor: default } .menu hr { border: 0; border-top: 1px solid var(--c-line); margin: 6px 4px }
+  .menu kbd { margin-left: auto; padding-left: 20px; font: 12.5px var(--f-ui); color: var(--c-ink-soft) }
+  .link { text-decoration: underline; text-underline-offset: 2px; font-weight: 500 }
+  .card { transition: transform .16s }
+}
+
+.canvas { position: absolute; inset: 0; overflow: hidden; touch-action: none; outline: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none }
+.canvas:focus-visible { outline: none; box-shadow: inset 0 0 0 3px var(--c-pick) }
+.dropzone { position: absolute; inset: 14px; border: 3px dashed #2B5BE3; border-radius: 18px; display: grid; place-items: center; font-size: 34px; color: #14223B; background: rgb(255 255 255 / .55); pointer-events: none }
+.edit-text { outline: none; white-space: pre-wrap; overflow-wrap: anywhere; font-variant-ligatures: none; caret-color: #2B5BE3; user-select: text; -webkit-user-select: text; cursor: text }
+.edit-text:empty::before { content: attr(data-hint); opacity: .45 }
+.fade-in { animation: fade .14s ease-out }
+.rise { animation: rise .2s cubic-bezier(.2, .8, .3, 1) }
+@keyframes fade { from { opacity: 0 } }
+@keyframes rise { from { transform: translateY(28px); opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important } }
+
+/* The front page. Its scenes are drawn in units of --u, so they keep their proportions at every width. */
+@layer components {
+  .light { color: var(--c-ink); background: var(--c-paper) }
+  .u { container-type: inline-size }
+  .cut-0 { clip-path: polygon(0 26px, 37% 6px, 100% 30px, 100% 100%, 0 100%) }
+  .cut-1 { clip-path: polygon(0 4px, 58% 28px, 100% 8px, 100% 100%, 0 100%) }
+  .cut-2 { clip-path: polygon(0 30px, 24% 10px, 100% 20px, 100% 100%, 0 100%) }
+  .cut-3 { clip-path: polygon(0 8px, 70% 30px, 100% 12px, 100% 100%, 0 100%) }
+}
+html { scroll-behavior: smooth }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+@utility scroll { overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--c-line) transparent }
