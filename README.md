@@ -44,6 +44,6 @@ Boards belong to one address in one browser. Moving to another domain later mean
 
 ## What is tested
 
-29 unit tests and 31 tests in a real browser cover making, saving and restoring boards, photos, undo, print frames, PDF, PNG and JPEG, backup files, touch gestures, a full disk and working offline. A board with 400 things and 120 photos moves at about 7 ms a frame.
+29 unit tests and 32 tests in a real browser cover making, saving and restoring boards, photos, undo, print frames, PDF, PNG and JPEG, backup files, touch gestures, a full disk and working offline. A board with 400 things and 120 photos moves at about 7 ms a frame.
 
 Not tested yet: a real iPhone or Android phone, Safari, Firefox and screen readers.
