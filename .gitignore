@@ -12,3 +12,6 @@ playwright-report
 design
 .planning
 .claude
+
+.vercel
+.env*

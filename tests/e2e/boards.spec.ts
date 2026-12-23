@@ -38,6 +38,15 @@ test('with less motion the front page is complete at once and nothing plays', as
   expect(await page.locator('[data-in], [data-tour]').count()).toBe(0)
 })
 
+test('storing files for offline use never holds up a page', async ({ page, context }) => {
+  // the printing fonts are only fetched for later; here they take very long
+  await context.route('**/fonts/*.ttf', async (r) => { await new Promise((ok) => setTimeout(ok, 9000)); await r.continue().catch(() => {}) })
+  await page.goto('/'); await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(600)
+  const t = Date.now()
+  await page.goto('/boards')
+  expect(Date.now() - t).toBeLessThan(4000)
+})
+
 test('all nine templates open with their pictures', async ({ page }) => {
   test.setTimeout(120_000)
   for (const t of ['annual', 'travel', 'career', 'money', 'fitness', 'home', 'growth', 'lifestyle', 'bucket']) {

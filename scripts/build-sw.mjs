@@ -8,7 +8,7 @@ const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })
 // so moving between pages would first miss. Each such file also gets the name that is asked for.
 walk(out)
 for (const f of [...files]) { const m = f.match(/^(.*\/)(__next\.[^/]+)\/(.+\.txt)$/); if (!m) continue; const to = `${m[1]}${m[2]}.${m[3].replaceAll('/', '.')}`; if (!files.includes(to)) { fs.copyFileSync(path.join(out, f), path.join(out, to)); files.push(to) } }
-const skip = (f) => f === '/sw.js' || f === '/licenses.txt' || f.endsWith('.map') || f.startsWith('/_next/static/chunks/pages/') || /^\/(robots|sitemap)/.test(f)
+const skip = (f) => f === '/sw.js' || f === '/licenses.txt' || f === '/previews/share.jpg' || f.endsWith('.map') || f.startsWith('/_next/static/chunks/pages/') || /^\/(robots|sitemap)/.test(f)
 const list = files.filter((f) => !skip(f)).sort(), hash = crypto.createHash('sha256')
 for (const f of list) hash.update(f).update(fs.readFileSync(path.join(out, f)))
 const later = (f) => f.startsWith('/art/') || f.startsWith('/previews/') || f.startsWith('/icons/') || (f.startsWith('/fonts/') && !f.startsWith('/fonts/ui-')) || f.endsWith('.txt')
